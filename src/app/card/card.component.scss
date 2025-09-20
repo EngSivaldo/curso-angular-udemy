@@ -83,7 +83,20 @@ body {
   }
 }
 
-//fazendo alteracao na classe  .mdc-slider__track--active_fill de forma especifica
-:host ::ng-deep mat-slider .mdc-slider__track--active_fill {
-  border-color: yellow !important;
+div[sivaldo] {
+  background: #6b7280;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease, transform 0.1s ease;
+
+  &:hover {
+    background: #9ca3af;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
 }

@@ -4,7 +4,15 @@
   <app-card-roxo-button></app-card-roxo-button>
   <app-card-button-cancel id="primeiro-button"></app-card-button-cancel>
 
-  <mat-slider min="4" max="5" step="0.5" value="1.5">
+  <mat-slider
+    id="custon-slider"
+    min="0"
+    max="100000"
+    step="1000"
+    showTickMarks
+    discrete
+    [displayWith]="formatLabel"
+  >
     <input matSliderThumb />
   </mat-slider>
 </div>
